@@ -5,6 +5,11 @@ tags:
   - rag
 author: sarcque
 name: purili
+repo: https://github.com/Sarcque/purili-dify
+contact: hello@puri.li
+network:
+  domains:
+    - puri.li
 label:
   en_US: Purili
 description:

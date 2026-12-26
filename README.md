@@ -17,3 +17,4 @@ The plugin does not fetch arbitrary result URLs or execute external content. Sea
 Source: https://github.com/Sarcque/purili-dify
 
 Support and feedback: https://github.com/Sarcque/purili-dify/issues
+Email: hello@puri.li
