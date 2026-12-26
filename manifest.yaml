@@ -1,0 +1,31 @@
+version: 0.0.1
+type: plugin
+tags:
+  - search
+  - rag
+author: sarcque
+name: purili
+label:
+  en_US: Purili
+description:
+  en_US: Search the independent Purili web index without an API key.
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/purili.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: null
+created_at: 2026-12-26T13:08:09.921750063+01:00
+privacy: PRIVACY.md
+verified: false

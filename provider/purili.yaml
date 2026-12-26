@@ -1,0 +1,13 @@
+identity:
+  author: sarcque
+  name: purili
+  label:
+    en_US: Purili
+  description:
+    en_US: Search Purili's independent web index without an API key.
+  icon: icon.svg
+tools:
+  - tools/purili.yaml
+extra:
+  python:
+    source: provider/purili.py
