@@ -15,3 +15,5 @@ The tool returns `results` (title, url, description), `page` and `has_next`. Sub
 The plugin does not fetch arbitrary result URLs or execute external content. Searches are sent to Purili; avoid sending secrets and sensitive personal information. See [privacy policy](https://puri.li/privacy) and [PRIVACY.md](PRIVACY.md).
 
 Source: https://github.com/Sarcque/purili-dify
+
+Support and feedback: https://github.com/Sarcque/purili-dify/issues
